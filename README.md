@@ -6,7 +6,7 @@
 
 **เปิดแอป:** https://baboonbotdev.github.io/Nostraculum/
 
-รุ่นล่าสุด **1.4.3** (25 ธ.ค. 2569) · Built by JinJin
+รุ่นล่าสุด **1.4.4** (25 ธ.ค. 2569) · Built by JinJin
 
 ## ทำอะไรได้
 - **ดวงวันนี้** — ป้ายดี / ปานกลาง / ต้องระวัง พร้อมคำแนะนำ และแถบ 7 วัน
@@ -40,6 +40,7 @@
 ## รุ่น
 | รุ่น | สาระสำคัญ |
 |---|---|
+| 1.4.4 | กลับหน้าแรกได้หลังกด "ดูวันดีของฉัน" หรือ "ดูตัวอย่างก่อน" ทั้งจากโลโก้ ปุ่มบ้าน ปุ่ม "‹ กลับ" และปุ่ม back ของมือถือ |
 | 1.4.3 | ปุ่ม back ของมือถือถอยทีละขั้นแทนการออกจากแอป · ปุ่ม "‹ กลับ" และปุ่มบ้านทุกหน้า |
 | 1.4.2 | ไฟล์สำรองที่ถูกแก้มารันโค้ดไม่ได้ และหน้าแอปส่งคำขอไปเว็บอื่นไม่ได้ · คำทายที่บันทึกล่วงหน้าเปลี่ยนตามเวลาเกิดที่แก้ · โหมดปิดตาซ่อนวันนี้ทันที · ย้ายเครื่องแล้วตัวเลือกการคำนวณตามไปด้วย · บอกว่าเวลาเกิดมีผลกับป้ายแค่ไหน · ปุ่มดวงทั้งปีในเดือน ธ.ค.–ม.ค. |
 | 1.4.1 | เปิดหลายแท็บแล้วข้อมูลไม่ทับกัน · "วันนี้" ขึ้นวันใหม่เองเมื่อเปิดค้างไว้ · "สูงกว่าการเดาสุ่ม" ให้เฉพาะจากวันที่ตอบแบบปิดตาอย่างน้อย 30 วัน · เตือนพื้นที่เก็บตามเบราว์เซอร์ที่ใช้ (รวม Safari) · ลิงก์แอปในข้อความและการ์ดแชร์ |
@@ -49,7 +50,7 @@
 | 1.1 | ฤกษ์บนแยกช่วงกลางวัน/กลางดึก · "ดวงวันนั้น" ในวันดี · หน้าแรกสั้นลง |
 | 1.0 | รุ่นแรกที่ล็อกไว้ |
 
-เลขรุ่นดูได้ที่ท้ายหน้าแอป เช่น "Nostraculum · เวอร์ชัน 1.4.3 · Built by JinJin"
+เลขรุ่นดูได้ที่ท้ายหน้าแอป เช่น "Nostraculum · เวอร์ชัน 1.4.4 · Built by JinJin"
 
 ## ไฟล์หลัก
 - `index.html` — ตัวแอป (หน้าที่ GitHub Pages เปิด)
@@ -58,7 +59,7 @@
 - `fonts/` — ฟอนต์พร้อมไฟล์สัญญาอนุญาต
 - `_headers` — ตั้งค่าแคชสำหรับ Cloudflare Pages / Netlify (GitHub Pages ไม่ใช้)
 
-SHA-256 ของ `index.html` รุ่น 1.4.3: `e75303c54df105b4146fce0db47077b42f9f172157d4bdc52a2b6e0d9071ebb8`
+SHA-256 ของ `index.html` รุ่น 1.4.4: `bcf15f9091029f9806ec2c00a124546cac1b171852cee9760fc39fbfb5702528`
 
 ## เครดิตและสัญญาอนุญาต
 - Astronomy Engine 2.1.19 — Don Cross (MIT)
@@ -77,7 +78,7 @@ A multi-system astrology app in Thai and English, made for phones. It installs l
 
 **Open the app:** https://baboonbotdev.github.io/Nostraculum/
 
-Latest version **1.4.3** (25 Dec 2026) · Built by JinJin
+Latest version **1.4.4** (25 Dec 2026) · Built by JinJin
 
 ## What it does
 - **Today** — a Favourable / Mixed / Challenging label with advice, and a 7-day strip
@@ -111,6 +112,7 @@ Seven systems: Western · Thai · BaZi · Jyotish · Islamic-era astrology · Th
 ## Versions
 | Version | Highlights |
 |---|---|
+| 1.4.4 | From "Show my good days" or the sample, the logo, Home, "‹ Back" and the phone's back return to the first page |
 | 1.4.3 | The phone's back goes one step back instead of leaving the app · "‹ Back" and Home buttons on every page |
 | 1.4.2 | A changed backup file cannot run code, and the page cannot contact other sites · predictions logged ahead follow a corrected birth time · blind mode hides today at once · calculation options move to a new device · says how much the birth time matters · a button to the year's reading in December and January |
 | 1.4.1 | Several open tabs no longer overwrite each other · "today" moves on by itself when the app is left open · "better than chance" only from 30 or more days judged blind · storage warning fits the browser in use, Safari included · the app's address in shared text and cards |
@@ -120,7 +122,7 @@ Seven systems: Western · Thai · BaZi · Jyotish · Islamic-era astrology · Th
 | 1.1 | Auspicious hours split into daytime / late-night · "your day" on good days · shorter home page |
 | 1.0 | First locked release |
 
-The version number is at the foot of the app, e.g. "Nostraculum · Version 1.4.3 · Built by JinJin".
+The version number is at the foot of the app, e.g. "Nostraculum · Version 1.4.4 · Built by JinJin".
 
 ## Main files
 - `index.html` — the app (the page GitHub Pages serves)
@@ -129,7 +131,7 @@ The version number is at the foot of the app, e.g. "Nostraculum · Version 1.4.3
 - `fonts/` — fonts with their licence texts
 - `_headers` — cache settings for Cloudflare Pages / Netlify (GitHub Pages ignores it)
 
-SHA-256 of `index.html` 1.4.3: `e75303c54df105b4146fce0db47077b42f9f172157d4bdc52a2b6e0d9071ebb8`
+SHA-256 of `index.html` 1.4.4: `bcf15f9091029f9806ec2c00a124546cac1b171852cee9760fc39fbfb5702528`
 
 ## Credits and licences
 - Astronomy Engine 2.1.19 — Don Cross (MIT)
