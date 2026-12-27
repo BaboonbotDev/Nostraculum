@@ -6,9 +6,11 @@
 
 **เปิดแอป:** https://baboonbotdev.github.io/Nostraculum/
 
-รุ่นล่าสุด **1.6** (26 ธ.ค. 2569) · Built by JinJin
+รุ่นล่าสุด **1.7** (27 ธ.ค. 2569) · Built by JinJin
 
 ## ทำอะไรได้
+- **แบบง่าย** (หน้าแรกของผู้ใช้ใหม่) — ใส่แค่วันเกิด อ่านจบในหน้าเดียว: นิสัย การเงิน ความรัก การงาน สุขภาพ และวันนี้ ไม่มีศัพท์โหราศาสตร์ กด "เพราะอะไร" ดูเหตุผลได้ทุกข้อ
+- **แบบละเอียด** — ทุกอย่างข้างล่างนี้ สลับได้จากด้านบนของหน้าแรกหรือจากเมนู
 - **ดวงวันนี้** — ป้ายดี / ปานกลาง / ต้องระวัง พร้อมคำแนะนำ และแถบ 7 วัน
 - **ดวงบุคคล** — พื้นดวง การงาน ความสัมพันธ์ การเงิน และจังหวะชีวิต บอกว่าแต่ละระดับมาจากกี่ศาสตร์
 - **ดวงคู่ (สมพงษ์)** — เทียบสองดวงด้วยกฎของปโตเลมี ปาจื้อ และอัษฏกูฏ
@@ -40,6 +42,7 @@
 ## รุ่น
 | รุ่น | สาระสำคัญ |
 |---|---|
+| 1.7 | แบบง่ายหน้าเดียว 6 การ์ด ใส่แค่วันเกิด สำหรับผู้ใช้ใหม่ · แบบละเอียดคือของเดิมทั้งหมด สลับได้ตลอด ผู้ใช้เดิมอยู่แบบละเอียดเหมือนเดิม |
 | 1.6 | หัวข้อใหม่ "เรื่องที่อยากรู้ · 12 เดือนข้างหน้า": การเงินและมีกินมีใช้ ความรัก สุขภาพ อุบัติเหตุ ลาภลอย พร้อมเหตุผลและโศลกที่อ้าง · เศรษฐกิจของเมืองและประเทศทีละเดือน · สมุดบันทึกตรวจได้ว่าเดือนที่ชี้เกิดเรื่องนั้นบ่อยกว่าจริงไหม · ไม่ให้เลข ไม่บอกจังหวะซื้อขาย และไม่วินิจฉัยโรค |
 | 1.5.1 | คำทายดวงจันทร์ตามภพเขียนใหม่ 7 จาก 12 ข้อให้ตรงกับผลทีปิกา 26.12 และบอกที่มาไว้ข้างคำแนะนำ · ป้ายและกฎไม่เปลี่ยน |
 | 1.5 | ดวงรายปีและรายเดือนขึ้นต้นด้วยเรื่องที่ยังไม่ผ่าน และบอกทุกรอบของดาวที่ถอยกลับมา · คำทายของดวงจันทร์เจาะจงตามจุดที่สัมผัส · **เปลี่ยนกฎ:** ดวงจันทร์จรไม่มีแต้มบวก ป้ายรายวันเปลี่ยนราว 17% ของวัน สถิติในสมุดบันทึกแยกก่อนและหลัง · พาดหัวบอกว่าเป็นวันของเรื่องอะไร · พื้นดวงที่มีปัจจัยแค่ 1–2 ข้อไม่ขึ้นป้ายใหญ่ |
@@ -53,7 +56,7 @@
 | 1.1 | ฤกษ์บนแยกช่วงกลางวัน/กลางดึก · "ดวงวันนั้น" ในวันดี · หน้าแรกสั้นลง |
 | 1.0 | รุ่นแรกที่ล็อกไว้ |
 
-เลขรุ่นดูได้ที่ท้ายหน้าแอป เช่น "Nostraculum · เวอร์ชัน 1.6 · Built by JinJin"
+เลขรุ่นดูได้ที่ท้ายหน้าแอป เช่น "Nostraculum · เวอร์ชัน 1.7 · Built by JinJin"
 
 ## ไฟล์หลัก
 - `index.html` — ตัวแอป (หน้าที่ GitHub Pages เปิด)
@@ -62,7 +65,7 @@
 - `fonts/` — ฟอนต์พร้อมไฟล์สัญญาอนุญาต
 - `_headers` — ตั้งค่าแคชสำหรับ Cloudflare Pages / Netlify (GitHub Pages ไม่ใช้)
 
-SHA-256 ของ `index.html` รุ่น 1.6: `a1f230a2c21d4ba64fe571ac0b165ad324e268e0883248652f17d5e7b3edcd13`
+SHA-256 ของ `index.html` รุ่น 1.7: `d53713ac2d11dc1e4869bb7f4cac63c48bd49e6e2281197875b799434550f0c5`
 
 ## เครดิตและสัญญาอนุญาต
 - Astronomy Engine 2.1.19 — Don Cross (MIT)
@@ -81,9 +84,11 @@ A multi-system astrology app in Thai and English, made for phones. It installs l
 
 **Open the app:** https://baboonbotdev.github.io/Nostraculum/
 
-Latest version **1.6** (26 Dec 2026) · Built by JinJin
+Latest version **1.7** (27 Dec 2026) · Built by JinJin
 
 ## What it does
+- **Basic** (what a new visitor sees) — enter a birth date and read one page: what you are like, money, love, work, health and today, in plain words, with a "Why" link on every card
+- **Advanced** — everything below; switch at the top of the home page or from the menu
 - **Today** — a Favourable / Mixed / Challenging label with advice, and a 7-day strip
 - **A person** — foundations, career, relationships, money and timing, showing how many systems each rating rests on
 - **Compatibility** — two charts compared by the rules of Ptolemy, BaZi and Ashtakoota
@@ -115,6 +120,7 @@ Seven systems: Western · Thai · BaZi · Jyotish · Islamic-era astrology · Th
 ## Versions
 | Version | Highlights |
 |---|---|
+| 1.7 | A one-page Basic view with six cards from a birth date alone, for new visitors · Advanced is everything as before; switch at any time, and existing users stay in Advanced |
 | 1.6 | New: "What people ask · next 12 months" — money and enough to live on, love, health, accidents, windfall, each with its reasons and the verse cited · the economy of cities and countries month by month · the journal checks whether the months pointed to really do better · no lucky numbers, trading signals or diagnoses |
 | 1.5.1 | Seven of the twelve texts for the Moon by house rewritten to follow Phaladeepika 26.12, which is now named next to the advice · levels and rules unchanged |
 | 1.5 | Year and month readings lead with what is not over yet and name every pass of a planet that turns back · the Moon's texts depend on the point it touches · **rule change:** no bonus for the transiting Moon; about 17% of day labels change, and the journal keeps results before and after apart · the verdict starts with what the day is about · natal areas with only 1–2 rated factors get no level |
@@ -128,7 +134,7 @@ Seven systems: Western · Thai · BaZi · Jyotish · Islamic-era astrology · Th
 | 1.1 | Auspicious hours split into daytime / late-night · "your day" on good days · shorter home page |
 | 1.0 | First locked release |
 
-The version number is at the foot of the app, e.g. "Nostraculum · Version 1.6 · Built by JinJin".
+The version number is at the foot of the app, e.g. "Nostraculum · Version 1.7 · Built by JinJin".
 
 ## Main files
 - `index.html` — the app (the page GitHub Pages serves)
@@ -137,7 +143,7 @@ The version number is at the foot of the app, e.g. "Nostraculum · Version 1.6 �
 - `fonts/` — fonts with their licence texts
 - `_headers` — cache settings for Cloudflare Pages / Netlify (GitHub Pages ignores it)
 
-SHA-256 of `index.html` 1.6: `a1f230a2c21d4ba64fe571ac0b165ad324e268e0883248652f17d5e7b3edcd13`
+SHA-256 of `index.html` 1.7: `d53713ac2d11dc1e4869bb7f4cac63c48bd49e6e2281197875b799434550f0c5`
 
 ## Credits and licences
 - Astronomy Engine 2.1.19 — Don Cross (MIT)
