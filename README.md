@@ -6,7 +6,7 @@
 
 **เปิดแอป:** https://baboonbotdev.github.io/Nostraculum/
 
-รุ่นล่าสุด **1.5.1** (26 ธ.ค. 2569) · Built by JinJin
+รุ่นล่าสุด **1.6** (26 ธ.ค. 2569) · Built by JinJin
 
 ## ทำอะไรได้
 - **ดวงวันนี้** — ป้ายดี / ปานกลาง / ต้องระวัง พร้อมคำแนะนำ และแถบ 7 วัน
@@ -40,6 +40,7 @@
 ## รุ่น
 | รุ่น | สาระสำคัญ |
 |---|---|
+| 1.6 | หัวข้อใหม่ "เรื่องที่อยากรู้ · 12 เดือนข้างหน้า": การเงินและมีกินมีใช้ ความรัก สุขภาพ อุบัติเหตุ ลาภลอย พร้อมเหตุผลและโศลกที่อ้าง · เศรษฐกิจของเมืองและประเทศทีละเดือน · สมุดบันทึกตรวจได้ว่าเดือนที่ชี้เกิดเรื่องนั้นบ่อยกว่าจริงไหม · ไม่ให้เลข ไม่บอกจังหวะซื้อขาย และไม่วินิจฉัยโรค |
 | 1.5.1 | คำทายดวงจันทร์ตามภพเขียนใหม่ 7 จาก 12 ข้อให้ตรงกับผลทีปิกา 26.12 และบอกที่มาไว้ข้างคำแนะนำ · ป้ายและกฎไม่เปลี่ยน |
 | 1.5 | ดวงรายปีและรายเดือนขึ้นต้นด้วยเรื่องที่ยังไม่ผ่าน และบอกทุกรอบของดาวที่ถอยกลับมา · คำทายของดวงจันทร์เจาะจงตามจุดที่สัมผัส · **เปลี่ยนกฎ:** ดวงจันทร์จรไม่มีแต้มบวก ป้ายรายวันเปลี่ยนราว 17% ของวัน สถิติในสมุดบันทึกแยกก่อนและหลัง · พาดหัวบอกว่าเป็นวันของเรื่องอะไร · พื้นดวงที่มีปัจจัยแค่ 1–2 ข้อไม่ขึ้นป้ายใหญ่ |
 | 1.4.4 | กลับหน้าแรกได้หลังกด "ดูวันดีของฉัน" หรือ "ดูตัวอย่างก่อน" ทั้งจากโลโก้ ปุ่มบ้าน ปุ่ม "‹ กลับ" และปุ่ม back ของมือถือ |
@@ -52,7 +53,7 @@
 | 1.1 | ฤกษ์บนแยกช่วงกลางวัน/กลางดึก · "ดวงวันนั้น" ในวันดี · หน้าแรกสั้นลง |
 | 1.0 | รุ่นแรกที่ล็อกไว้ |
 
-เลขรุ่นดูได้ที่ท้ายหน้าแอป เช่น "Nostraculum · เวอร์ชัน 1.5.1 · Built by JinJin"
+เลขรุ่นดูได้ที่ท้ายหน้าแอป เช่น "Nostraculum · เวอร์ชัน 1.6 · Built by JinJin"
 
 ## ไฟล์หลัก
 - `index.html` — ตัวแอป (หน้าที่ GitHub Pages เปิด)
@@ -61,7 +62,7 @@
 - `fonts/` — ฟอนต์พร้อมไฟล์สัญญาอนุญาต
 - `_headers` — ตั้งค่าแคชสำหรับ Cloudflare Pages / Netlify (GitHub Pages ไม่ใช้)
 
-SHA-256 ของ `index.html` รุ่น 1.5.1: `4c24f0491af55a580e7a143a88f064cf2aaa48ab86da9e698456e6060d27f04d`
+SHA-256 ของ `index.html` รุ่น 1.6: `a1f230a2c21d4ba64fe571ac0b165ad324e268e0883248652f17d5e7b3edcd13`
 
 ## เครดิตและสัญญาอนุญาต
 - Astronomy Engine 2.1.19 — Don Cross (MIT)
@@ -80,7 +81,7 @@ A multi-system astrology app in Thai and English, made for phones. It installs l
 
 **Open the app:** https://baboonbotdev.github.io/Nostraculum/
 
-Latest version **1.5.1** (26 Dec 2026) · Built by JinJin
+Latest version **1.6** (26 Dec 2026) · Built by JinJin
 
 ## What it does
 - **Today** — a Favourable / Mixed / Challenging label with advice, and a 7-day strip
@@ -114,6 +115,7 @@ Seven systems: Western · Thai · BaZi · Jyotish · Islamic-era astrology · Th
 ## Versions
 | Version | Highlights |
 |---|---|
+| 1.6 | New: "What people ask · next 12 months" — money and enough to live on, love, health, accidents, windfall, each with its reasons and the verse cited · the economy of cities and countries month by month · the journal checks whether the months pointed to really do better · no lucky numbers, trading signals or diagnoses |
 | 1.5.1 | Seven of the twelve texts for the Moon by house rewritten to follow Phaladeepika 26.12, which is now named next to the advice · levels and rules unchanged |
 | 1.5 | Year and month readings lead with what is not over yet and name every pass of a planet that turns back · the Moon's texts depend on the point it touches · **rule change:** no bonus for the transiting Moon; about 17% of day labels change, and the journal keeps results before and after apart · the verdict starts with what the day is about · natal areas with only 1–2 rated factors get no level |
 | 1.4.4 | From "Show my good days" or the sample, the logo, Home, "‹ Back" and the phone's back return to the first page |
@@ -126,7 +128,7 @@ Seven systems: Western · Thai · BaZi · Jyotish · Islamic-era astrology · Th
 | 1.1 | Auspicious hours split into daytime / late-night · "your day" on good days · shorter home page |
 | 1.0 | First locked release |
 
-The version number is at the foot of the app, e.g. "Nostraculum · Version 1.5.1 · Built by JinJin".
+The version number is at the foot of the app, e.g. "Nostraculum · Version 1.6 · Built by JinJin".
 
 ## Main files
 - `index.html` — the app (the page GitHub Pages serves)
@@ -135,7 +137,7 @@ The version number is at the foot of the app, e.g. "Nostraculum · Version 1.5.1
 - `fonts/` — fonts with their licence texts
 - `_headers` — cache settings for Cloudflare Pages / Netlify (GitHub Pages ignores it)
 
-SHA-256 of `index.html` 1.5.1: `4c24f0491af55a580e7a143a88f064cf2aaa48ab86da9e698456e6060d27f04d`
+SHA-256 of `index.html` 1.6: `a1f230a2c21d4ba64fe571ac0b165ad324e268e0883248652f17d5e7b3edcd13`
 
 ## Credits and licences
 - Astronomy Engine 2.1.19 — Don Cross (MIT)
