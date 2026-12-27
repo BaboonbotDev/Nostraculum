@@ -6,7 +6,7 @@
 
 **เปิดแอป:** https://baboonbotdev.github.io/Nostraculum/
 
-รุ่นล่าสุด **1.8** (27 ธ.ค. 2569) · Built by JinJin
+รุ่นล่าสุด **1.8.1** (27 ธ.ค. 2569) · Built by JinJin
 
 ## ทำอะไรได้
 - **แบบง่าย** (หน้าแรกของผู้ใช้ใหม่) — ใส่แค่วันเกิด อ่านจบในหน้าเดียว: นิสัย การเงิน ความรัก การงาน สุขภาพ และวันนี้ ไม่มีศัพท์โหราศาสตร์ กด "เพราะอะไร" ดูเหตุผลได้ทุกข้อ
@@ -44,6 +44,7 @@
 ## รุ่น
 | รุ่น | สาระสำคัญ |
 |---|---|
+| 1.8.1 | ข้อความท้ายการ์ดแชร์สั้นลง |
 | 1.8 | การ์ดภาพไว้แชร์: ดวงวันนี้เป็นสภาพอากาศ และการ์ดนิสัย 12 แบบ · เลือกเพื่อนประจำตัวได้ 5 ตัว · ภาพประจำวันในแบบง่าย |
 | 1.7 | แบบง่ายหน้าเดียว 6 การ์ด ใส่แค่วันเกิด สำหรับผู้ใช้ใหม่ · แบบละเอียดคือของเดิมทั้งหมด สลับได้ตลอด ผู้ใช้เดิมอยู่แบบละเอียดเหมือนเดิม |
 | 1.6 | หัวข้อใหม่ "เรื่องที่อยากรู้ · 12 เดือนข้างหน้า": การเงินและมีกินมีใช้ ความรัก สุขภาพ อุบัติเหตุ ลาภลอย พร้อมเหตุผลและโศลกที่อ้าง · เศรษฐกิจของเมืองและประเทศทีละเดือน · สมุดบันทึกตรวจได้ว่าเดือนที่ชี้เกิดเรื่องนั้นบ่อยกว่าจริงไหม · ไม่ให้เลข ไม่บอกจังหวะซื้อขาย และไม่วินิจฉัยโรค |
@@ -59,7 +60,7 @@
 | 1.1 | ฤกษ์บนแยกช่วงกลางวัน/กลางดึก · "ดวงวันนั้น" ในวันดี · หน้าแรกสั้นลง |
 | 1.0 | รุ่นแรกที่ล็อกไว้ |
 
-เลขรุ่นดูได้ที่ท้ายหน้าแอป เช่น "Nostraculum · เวอร์ชัน 1.8 · Built by JinJin"
+เลขรุ่นดูได้ที่ท้ายหน้าแอป เช่น "Nostraculum · เวอร์ชัน 1.8.1 · Built by JinJin"
 
 ## ไฟล์หลัก
 - `index.html` — ตัวแอป (หน้าที่ GitHub Pages เปิด)
@@ -68,7 +69,7 @@
 - `fonts/` — ฟอนต์พร้อมไฟล์สัญญาอนุญาต
 - `_headers` — ตั้งค่าแคชสำหรับ Cloudflare Pages / Netlify (GitHub Pages ไม่ใช้)
 
-SHA-256 ของ `index.html` รุ่น 1.8: `eeba6e8a620bd3defefe65279c3cd15d106d55253313e2e610a06efb80cfd62e`
+SHA-256 ของ `index.html` รุ่น 1.8.1: `f9098b3f63e0c379c2782f15b9d2bea0a5aba3bd9261dafd5283922faedd7a1a`
 
 ## เครดิตและสัญญาอนุญาต
 - Astronomy Engine 2.1.19 — Don Cross (MIT)
@@ -87,7 +88,7 @@ A multi-system astrology app in Thai and English, made for phones. It installs l
 
 **Open the app:** https://baboonbotdev.github.io/Nostraculum/
 
-Latest version **1.8** (27 Dec 2026) · Built by JinJin
+Latest version **1.8.1** (27 Dec 2026) · Built by JinJin
 
 ## What it does
 - **Basic** (what a new visitor sees) — enter a birth date and read one page: what you are like, money, love, work, health and today, in plain words, with a "Why" link on every card
@@ -125,6 +126,7 @@ Seven systems: Western · Thai · BaZi · Jyotish · Islamic-era astrology · Th
 ## Versions
 | Version | Highlights |
 |---|---|
+| 1.8.1 | Shorter footer on the share cards |
 | 1.8 | Picture cards to share: your day as weather, and twelve type cards · five companions to choose from · a picture of the day in Basic |
 | 1.7 | A one-page Basic view with six cards from a birth date alone, for new visitors · Advanced is everything as before; switch at any time, and existing users stay in Advanced |
 | 1.6 | New: "What people ask · next 12 months" — money and enough to live on, love, health, accidents, windfall, each with its reasons and the verse cited · the economy of cities and countries month by month · the journal checks whether the months pointed to really do better · no lucky numbers, trading signals or diagnoses |
@@ -140,7 +142,7 @@ Seven systems: Western · Thai · BaZi · Jyotish · Islamic-era astrology · Th
 | 1.1 | Auspicious hours split into daytime / late-night · "your day" on good days · shorter home page |
 | 1.0 | First locked release |
 
-The version number is at the foot of the app, e.g. "Nostraculum · Version 1.8 · Built by JinJin".
+The version number is at the foot of the app, e.g. "Nostraculum · Version 1.8.1 · Built by JinJin".
 
 ## Main files
 - `index.html` — the app (the page GitHub Pages serves)
@@ -149,7 +151,7 @@ The version number is at the foot of the app, e.g. "Nostraculum · Version 1.8 �
 - `fonts/` — fonts with their licence texts
 - `_headers` — cache settings for Cloudflare Pages / Netlify (GitHub Pages ignores it)
 
-SHA-256 of `index.html` 1.8: `eeba6e8a620bd3defefe65279c3cd15d106d55253313e2e610a06efb80cfd62e`
+SHA-256 of `index.html` 1.8.1: `f9098b3f63e0c379c2782f15b9d2bea0a5aba3bd9261dafd5283922faedd7a1a`
 
 ## Credits and licences
 - Astronomy Engine 2.1.19 — Don Cross (MIT)
