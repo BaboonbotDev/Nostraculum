@@ -6,10 +6,11 @@
 
 **เปิดแอป:** https://baboonbotdev.github.io/Nostraculum/
 
-รุ่นล่าสุด **1.7** (27 ธ.ค. 2569) · Built by JinJin
+รุ่นล่าสุด **1.8** (27 ธ.ค. 2569) · Built by JinJin
 
 ## ทำอะไรได้
 - **แบบง่าย** (หน้าแรกของผู้ใช้ใหม่) — ใส่แค่วันเกิด อ่านจบในหน้าเดียว: นิสัย การเงิน ความรัก การงาน สุขภาพ และวันนี้ ไม่มีศัพท์โหราศาสตร์ กด "เพราะอะไร" ดูเหตุผลได้ทุกข้อ
+- **การ์ดแชร์** — ดวงวันนี้เป็นสภาพอากาศ (ฟ้าใส เมฆลอย ฝนพรำ) และการ์ดนิสัย 12 แบบ กับเพื่อนประจำตัว 5 ตัว ไม่มีชื่อและวันเกิดบนภาพ
 - **แบบละเอียด** — ทุกอย่างข้างล่างนี้ สลับได้จากด้านบนของหน้าแรกหรือจากเมนู
 - **ดวงวันนี้** — ป้ายดี / ปานกลาง / ต้องระวัง พร้อมคำแนะนำ และแถบ 7 วัน
 - **ดวงบุคคล** — พื้นดวง การงาน ความสัมพันธ์ การเงิน และจังหวะชีวิต บอกว่าแต่ละระดับมาจากกี่ศาสตร์
@@ -30,6 +31,7 @@
 - ไม่มีบัญชี ไม่มีเซิร์ฟเวอร์ ทดสอบแล้วว่าใช้งานทุกหน้าโดยไม่มีคำขอใดออกนอกเครื่อง
 - หน้าแอปตั้งกฎให้เบราว์เซอร์ห้ามติดต่อเว็บอื่น (Content-Security-Policy ตั้งแต่ 1.4.2)
 - แอปบันทึกลงเครื่องเฉพาะเมื่อผู้ใช้อนุญาต ส่งออก นำเข้า และลบข้อมูลทั้งหมดได้จากเมนู "ข้อมูลของคุณ"
+- ปุ่มแชร์ลิงก์ไป LINE, Facebook, X เปิดหน้าของเว็บนั้นเมื่อกดเท่านั้น และส่งไปแค่ที่อยู่ของแอปกับคำบนการ์ด
 - ข้อความและการ์ดที่ผู้ใช้กดแชร์เองมีลิงก์แอป ไม่มีวันเกิด และไม่แสดงชื่อเว้นแต่ผู้ใช้เลือก
 
 ## ความถูกต้องและข้อจำกัด
@@ -42,6 +44,7 @@
 ## รุ่น
 | รุ่น | สาระสำคัญ |
 |---|---|
+| 1.8 | การ์ดภาพไว้แชร์: ดวงวันนี้เป็นสภาพอากาศ และการ์ดนิสัย 12 แบบ · เลือกเพื่อนประจำตัวได้ 5 ตัว · ภาพประจำวันในแบบง่าย |
 | 1.7 | แบบง่ายหน้าเดียว 6 การ์ด ใส่แค่วันเกิด สำหรับผู้ใช้ใหม่ · แบบละเอียดคือของเดิมทั้งหมด สลับได้ตลอด ผู้ใช้เดิมอยู่แบบละเอียดเหมือนเดิม |
 | 1.6 | หัวข้อใหม่ "เรื่องที่อยากรู้ · 12 เดือนข้างหน้า": การเงินและมีกินมีใช้ ความรัก สุขภาพ อุบัติเหตุ ลาภลอย พร้อมเหตุผลและโศลกที่อ้าง · เศรษฐกิจของเมืองและประเทศทีละเดือน · สมุดบันทึกตรวจได้ว่าเดือนที่ชี้เกิดเรื่องนั้นบ่อยกว่าจริงไหม · ไม่ให้เลข ไม่บอกจังหวะซื้อขาย และไม่วินิจฉัยโรค |
 | 1.5.1 | คำทายดวงจันทร์ตามภพเขียนใหม่ 7 จาก 12 ข้อให้ตรงกับผลทีปิกา 26.12 และบอกที่มาไว้ข้างคำแนะนำ · ป้ายและกฎไม่เปลี่ยน |
@@ -56,7 +59,7 @@
 | 1.1 | ฤกษ์บนแยกช่วงกลางวัน/กลางดึก · "ดวงวันนั้น" ในวันดี · หน้าแรกสั้นลง |
 | 1.0 | รุ่นแรกที่ล็อกไว้ |
 
-เลขรุ่นดูได้ที่ท้ายหน้าแอป เช่น "Nostraculum · เวอร์ชัน 1.7 · Built by JinJin"
+เลขรุ่นดูได้ที่ท้ายหน้าแอป เช่น "Nostraculum · เวอร์ชัน 1.8 · Built by JinJin"
 
 ## ไฟล์หลัก
 - `index.html` — ตัวแอป (หน้าที่ GitHub Pages เปิด)
@@ -65,7 +68,7 @@
 - `fonts/` — ฟอนต์พร้อมไฟล์สัญญาอนุญาต
 - `_headers` — ตั้งค่าแคชสำหรับ Cloudflare Pages / Netlify (GitHub Pages ไม่ใช้)
 
-SHA-256 ของ `index.html` รุ่น 1.7: `d53713ac2d11dc1e4869bb7f4cac63c48bd49e6e2281197875b799434550f0c5`
+SHA-256 ของ `index.html` รุ่น 1.8: `eeba6e8a620bd3defefe65279c3cd15d106d55253313e2e610a06efb80cfd62e`
 
 ## เครดิตและสัญญาอนุญาต
 - Astronomy Engine 2.1.19 — Don Cross (MIT)
@@ -84,10 +87,11 @@ A multi-system astrology app in Thai and English, made for phones. It installs l
 
 **Open the app:** https://baboonbotdev.github.io/Nostraculum/
 
-Latest version **1.7** (27 Dec 2026) · Built by JinJin
+Latest version **1.8** (27 Dec 2026) · Built by JinJin
 
 ## What it does
 - **Basic** (what a new visitor sees) — enter a birth date and read one page: what you are like, money, love, work, health and today, in plain words, with a "Why" link on every card
+- **Cards to share** — your day as weather (clear skies, drifting clouds, light rain) and twelve type cards, with five companions to choose from; no name or birth date on the picture
 - **Advanced** — everything below; switch at the top of the home page or from the menu
 - **Today** — a Favourable / Mixed / Challenging label with advice, and a 7-day strip
 - **A person** — foundations, career, relationships, money and timing, showing how many systems each rating rests on
@@ -108,6 +112,7 @@ Seven systems: Western · Thai · BaZi · Jyotish · Islamic-era astrology · Th
 - No account and no server. Tested: using every page sends no request off the device.
 - The page tells the browser not to contact any other site (Content-Security-Policy, since 1.4.2).
 - The app stores data only after the user allows it. Export, import and delete-all are under "Your data".
+- The link buttons for LINE, Facebook and X open that site only when tapped, and pass on just the app's address and the word on the card.
 - Text and cards the user chooses to share carry the app's address. They hold no birth data, and no name unless the user ticks it.
 
 ## Accuracy and limits
@@ -120,6 +125,7 @@ Seven systems: Western · Thai · BaZi · Jyotish · Islamic-era astrology · Th
 ## Versions
 | Version | Highlights |
 |---|---|
+| 1.8 | Picture cards to share: your day as weather, and twelve type cards · five companions to choose from · a picture of the day in Basic |
 | 1.7 | A one-page Basic view with six cards from a birth date alone, for new visitors · Advanced is everything as before; switch at any time, and existing users stay in Advanced |
 | 1.6 | New: "What people ask · next 12 months" — money and enough to live on, love, health, accidents, windfall, each with its reasons and the verse cited · the economy of cities and countries month by month · the journal checks whether the months pointed to really do better · no lucky numbers, trading signals or diagnoses |
 | 1.5.1 | Seven of the twelve texts for the Moon by house rewritten to follow Phaladeepika 26.12, which is now named next to the advice · levels and rules unchanged |
@@ -134,7 +140,7 @@ Seven systems: Western · Thai · BaZi · Jyotish · Islamic-era astrology · Th
 | 1.1 | Auspicious hours split into daytime / late-night · "your day" on good days · shorter home page |
 | 1.0 | First locked release |
 
-The version number is at the foot of the app, e.g. "Nostraculum · Version 1.7 · Built by JinJin".
+The version number is at the foot of the app, e.g. "Nostraculum · Version 1.8 · Built by JinJin".
 
 ## Main files
 - `index.html` — the app (the page GitHub Pages serves)
@@ -143,7 +149,7 @@ The version number is at the foot of the app, e.g. "Nostraculum · Version 1.7 �
 - `fonts/` — fonts with their licence texts
 - `_headers` — cache settings for Cloudflare Pages / Netlify (GitHub Pages ignores it)
 
-SHA-256 of `index.html` 1.7: `d53713ac2d11dc1e4869bb7f4cac63c48bd49e6e2281197875b799434550f0c5`
+SHA-256 of `index.html` 1.8: `eeba6e8a620bd3defefe65279c3cd15d106d55253313e2e610a06efb80cfd62e`
 
 ## Credits and licences
 - Astronomy Engine 2.1.19 — Don Cross (MIT)
